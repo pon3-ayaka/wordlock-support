@@ -15,7 +15,7 @@ WordLockは、SNSアプリを開く前に英単語クイズに挑戦する、iPh
 
 不具合のご報告やご要望は、下記のフォームからお送りください。
 
-**お問い合わせフォーム（準備中）**
+**[お問い合わせフォーム](https://docs.google.com/forms/d/e/1FAIpQLScRRjpDDwm-uS5QHM3D0onvgg7C85lQp9CU3YYhDt0OBb9tHw/viewform)**
 
 返信が必要な場合は、フォームにメールアドレスをご入力ください。
 
